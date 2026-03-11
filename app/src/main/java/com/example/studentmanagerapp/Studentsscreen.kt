@@ -59,14 +59,6 @@ fun StudentsScreen(
                 contentPadding = PaddingValues(16.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                item {
-                    Text(
-                        text = "${students.size} étudiant${if (students.size > 1) "s" else ""}",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f),
-                        modifier = Modifier.padding(bottom = 4.dp)
-                    )
-                }
                 itemsIndexed(students) { index, student ->
                     StudentCard(
                         student = student,
